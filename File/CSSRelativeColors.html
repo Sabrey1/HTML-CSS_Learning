@@ -1,0 +1,41 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        :root{
+            --bg-color: #06b3d1;
+        }
+        body{
+            background: var(--bg-color);
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+            align-items: center;
+        }
+        .card{
+                background: hsl(from var(--bg-color) hue saturation calc(lightness - 10%));
+
+            width: 320px;
+            padding: 16px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(50,50,93,.11), 0 1px 3px rgba(0,0,0,.08);
+            transition: all .3s ease-in-out;
+        }
+        .card:hover{
+            background: hsl(from var(--bg-color) hue saturation calc(lightness - 40%));
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2 class="title">CSS Nesting</h2>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. <span>Consequuntur</span> qui quidem doloremque, facere temporibus suscipit reiciendis maiores minima consectetur exercitationem</p>
+        <span>Consequuntur</span>
+        <button class="btn">Click Me</button>
+    </div>
+</body>
+</html>
